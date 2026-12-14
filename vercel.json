@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "ignoreCommand": "test ! -f index.html",
+  "buildCommand": "test -s index.html",
+  "outputDirectory": ".",
+  "trailingSlash": true
+}
