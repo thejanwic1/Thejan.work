@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+<defs>
+<linearGradient id="sky" x2=".25" y2="1"><stop stop-color="#78b8ff"/><stop offset=".39" stop-color="#b6defe"/><stop offset=".72" stop-color="#f4d4d3"/><stop offset="1" stop-color="#ffb181"/></linearGradient>
+<linearGradient id="ice" x1=".6" x2=".2" y2=".8"><stop stop-color="#2767df"/><stop offset=".26" stop-color="#539df1"/><stop offset=".54" stop-color="#95d4ff"/><stop offset="1" stop-color="#f8f0df"/></linearGradient>
+<linearGradient id="water" x1=".3" y1=".7" x2=".85" y2=".18"><stop stop-color="#c8ecff"/><stop offset=".34" stop-color="#66c4ff"/><stop offset=".69" stop-color="#1472ff"/><stop offset="1" stop-color="#1445ce"/></linearGradient>
+<linearGradient id="dusk" x1=".06" y1=".3" x2=".95" y2=".7"><stop stop-color="#ff523c"/><stop offset=".26" stop-color="#ff7750"/><stop offset=".58" stop-color="#ffae74"/><stop offset="1" stop-color="#fff0b0"/></linearGradient>
+<linearGradient id="red" x1=".01" y1=".4" x2=".78" y2=".64"><stop stop-color="#bd1040"/><stop offset=".32" stop-color="#f1123a"/><stop offset=".73" stop-color="#ff4233"/><stop offset="1" stop-color="#ff956b"/></linearGradient>
+<linearGradient id="slope" x1=".38" y1=".92" x2=".75" y2=".14"><stop stop-color="#080b6c"/><stop offset=".43" stop-color="#0b25a3"/><stop offset=".8" stop-color="#145ef6"/><stop offset="1" stop-color="#207aff"/></linearGradient>
+<linearGradient id="deep" x1=".14" y1=".75" x2=".88" y2=".4"><stop stop-color="#110f60"/><stop offset=".47" stop-color="#121f90"/><stop offset="1" stop-color="#001653"/></linearGradient>
+<linearGradient id="rim" x1=".1" y1=".9" x2=".86" y2=".3"><stop stop-color="#231785"/><stop offset=".5" stop-color="#1028be"/><stop offset="1" stop-color="#0048df"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H1600V1000H0Z"/>
+<path fill="url(#ice)" d="M560 687C1065 608 1077 94 1600 -128V1000H560Z"/>
+<path fill="url(#water)" d="M470 825C1075 688 1263 182 1600 144V1000H470Z"/>
+<path fill="url(#dusk)" d="M0 70C420 119 437 557 978 632L991 1000H0Z"/>
+<path fill="url(#red)" d="M0 258C365 250 421 693 1020 703V1000H0Z"/>
+<path fill="url(#slope)" d="M0 386C263 349 443 688 777 642C1097 598 1291 337 1600 377V1000H0Z"/>
+<path fill="url(#deep)" d="M0 458C225 439 397 818 879 713C1166 650 1307 477 1600 445V1000H0Z"/>
+<path fill="url(#rim)" d="M296 1000C847 956 1178 510 1600 582V1000Z"/>
+</svg>

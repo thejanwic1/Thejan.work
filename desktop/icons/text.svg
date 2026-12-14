@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+<linearGradient id="p" x2="0" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ececf0"/></linearGradient>
+<path d="M16 3H51L68 20V74Q68 77 65 77H16Q13 77 13 74V6Q13 3 16 3" fill="url(#p)" stroke="#0002"/>
+<path d="M51 3V17Q51 21 55 21H68Z" fill="#c9ccd0"/>
+<path stroke="#92959b" stroke-width="1.6" d="M21 28H60M21 33H60M21 38H60M21 43H44M21 52H60M21 57H60M21 62H55"/>
+</svg>
