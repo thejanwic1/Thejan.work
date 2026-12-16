@@ -1,7 +1,7 @@
 {
   "framework": null,
   "ignoreCommand": "test ! -f index.html",
-  "buildCommand": "test -s index.html",
+  "buildCommand": "test -s index.html && node -e 'const fs=require(\"node:fs\"), src=\"/_vercel/insights/script.js\"; for(const file of fs.readdirSync(\".\", {recursive:true})){ if(!/^(?:project\\/[^/]+\\/|projects\\/)?index\\.html$/.test(file))continue; const html=fs.readFileSync(file,\"utf8\"); if(!html.includes(src))fs.writeFileSync(file,html.replace(\"</head>\", `<script defer src=\"${src}\"></script></head>`)); }'",
   "outputDirectory": ".",
   "trailingSlash": true
 }
